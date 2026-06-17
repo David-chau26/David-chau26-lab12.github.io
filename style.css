@@ -1,0 +1,25 @@
+.carousel-item{
+  height: 32rem;
+}
+
+body {
+  padding-top: 56px;
+}
+.bg-img1{
+  background-color: #000;
+  background-size: cover;
+  background-image: url(./img/banner.jpg);
+  background-position: center;
+}
+.bg-img2{
+  background-color: #000;
+  background-size: cover;
+  background-image: url(./img/banner2.jpg);
+  background-position: center;
+}
+.bg-img3{
+  background-color: #000;
+  background-size: cover;
+  background-image: url(./img/banner3.jpg);
+  background-position: center;
+}
